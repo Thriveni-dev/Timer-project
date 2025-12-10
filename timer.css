@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.timer-container {
+  text-align: center;
+  padding: 20px 30px;
+  border-radius: 12px;
+  background: #1f2937;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.input-row {
+  margin-bottom: 15px;
+}
+
+#minutesInput {
+  width: 80px;
+  padding: 5px;
+  font-size: 16px;
+}
+
+#display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 15px 0 20px;
+}
+
+.buttons button {
+  margin: 0 5px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#startBtn { background: #10b981; color: #fff; }
+#pauseBtn { background: #f59e0b; color: #111827; }
+#resetBtn { background: #ef4444; color: #fff; }
+
+.buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
